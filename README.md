@@ -1,7 +1,7 @@
 ## <p align="center">👋 HELLO, I'm Yash.</p>
 
 ## 🚀 About
-I am web developer...
+I am Full Stack Engineer...
 
 ## 🛠 SKILLS
 
